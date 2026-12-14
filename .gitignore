@@ -1,0 +1,11 @@
+target/
+build/
+lib/
+data/
+*.db
+*.db-wal
+*.db-shm
+.idea/
+*.iml
+.vscode/
+.DS_Store
